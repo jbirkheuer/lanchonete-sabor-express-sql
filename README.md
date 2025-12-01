@@ -66,18 +66,18 @@ Este repositório contém todos os scripts necessários para criação, povoamen
 7. Por fim, execute os comandos de deletes.sql.
 
 Observação importante, para evitar erros como SQL_SAFE_UPDATES, desative temporariamente:
-SET SQL_SAFE_UPDATES = 0;
+
+- SET SQL_SAFE_UPDATES = 0;
 
 ---
 
 ## Conteúdo dos Scripts
 
 - create_tables.sql
-  Criação das tabelas do banco: Cliente, Produto, Pedido, Item_Pedido e Pagamento, com PK, FK e tipos de dados.
+Criação das tabelas do banco: Cliente, Produto, Pedido, Item_Pedido e Pagamento, com PK, FK e tipos de dados.
 
 - insert_dados.sql
-  Inserção de dados iniciais:
-
+Inserção de dados iniciais:
 1. Clientes
 2. Produtos
 3. Pedidos
@@ -85,14 +85,14 @@ SET SQL_SAFE_UPDATES = 0;
 5. Pagamentos
 
 - selects.sql
-  Consultas básicas usando:
-  SELECT, WHERE, ORDER BY, JOIN e LIMIT.
+Consultas básicas usando:
+SELECT, WHERE, ORDER BY, JOIN e LIMIT.
 
 - updates.sql
-  Três comandos UPDATE com condições (ex.: alterar preços ou nomes).
+Três comandos UPDATE com condições (ex.: alterar preços ou nomes).
 
 - deletes.sql
-  Três comandos DELETE com condições, respeitando as chaves estrangeiras.
+Três comandos DELETE com condições, respeitando as chaves estrangeiras.
 
 ---
 
